@@ -25,7 +25,7 @@ fn main() {
         let val2 = Box::new_in(4, &arena);
 
         //We then drop the values, but they are not yet strictly deallocated.
-        //Rread the docs for `Arena` for more information.
+        //Read the docs for `Arena` for more information.
         std::mem::drop(val2);
         //The value is never Dropped,  but it will be deallocated when `arena` is dropped.
         // `raw_val1` is bound to not outlive the lifetime of arena.
